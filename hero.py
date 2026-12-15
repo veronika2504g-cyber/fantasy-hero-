@@ -4,3 +4,6 @@ def run():
 
     def fight():
         print(f"{hero_name} вступає в бій і відбиває напад")
+
+    def say():
+        print(f"{hero_name} промовляє: За честь і справедливість!")
