@@ -9,4 +9,8 @@ def run():
         print(f"{hero_name} промовляє: За честь і справедливість!")
 
     def dance():
-        print(f"{hero_name} виконує переможний танець")
+        print(f"{hero_name} виконує переможний танець")\
+
+
+    def defend():
+        print(f"{hero_name} створює магічний бар'єр для захисту")
