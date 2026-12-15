@@ -17,3 +17,10 @@ def run():
 
     def rest():
         print(f"{hero_name} відпочиває біля нічного багаття")
+
+        run()
+        fight()
+        say()
+        dance()
+        defend()
+        rest()
