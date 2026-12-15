@@ -14,3 +14,6 @@ def run():
 
     def defend():
         print(f"{hero_name} створює магічний бар'єр для захисту")
+
+    def rest():
+        print(f"{hero_name} відпочиває біля нічного багаття")
